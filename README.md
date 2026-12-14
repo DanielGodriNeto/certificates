@@ -18,6 +18,7 @@ Click a badge to open its official verification page, or the certificate file wh
 <a href="https://coursera.org/verify/0H431NOK9TI0"><img src="certificates/google/ai-for-content-creation/badge.png" width="110" alt="AI for Content Creation"></a>
 <a href="https://coursera.org/verify/IFI1MFAO13YM"><img src="certificates/google/ai-for-data-analysis/badge.png" width="110" alt="AI for Data Analysis"></a>
 <a href="https://coursera.org/verify/31YKY3VYDG0O"><img src="certificates/google/ai-for-app-building/badge.png" width="110" alt="AI for App Building"></a>
+<a href="https://cert.efset.org/Fj5Ahr"><img src="certificates/ef-set/english-c2/badge.png" width="110" alt="EF SET English Certificate C2 Proficient"></a>
 <a href="https://www.hackerrank.com/certificates/3d53ee0041dd"><img src="certificates/hackerrank/rest-api-intermediate/badge.png" width="110" alt="REST API (Intermediate)"></a>
 <a href="https://www.hackerrank.com/certificates/fd42fbe736e7"><img src="certificates/hackerrank/sql-basic/badge.png" width="110" alt="SQL (Basic)"></a>
 <a href="certificates/tau/introduction-to-playwright/certificate.png"><img src="certificates/tau/introduction-to-playwright/badge.png" width="110" alt="Introduction to Playwright"></a>
@@ -42,6 +43,8 @@ Click a badge to open its official verification page, or the certificate file wh
 | AI for Data Analysis | Google (Coursera) | Jul 11, 2026 | [Verify](https://coursera.org/verify/IFI1MFAO13YM) | Private |
 | AI for App Building | Google (Coursera) | Jul 12, 2026 | [Verify](https://coursera.org/verify/31YKY3VYDG0O) | Private |
 | Foundations of Cybersecurity | Google (Coursera) | Jul 29, 2026 | [Verify](https://coursera.org/verify/CIV6AUM7RHKF) | Private |
+| English Certificate C2 Proficient (73/100) | EF SET | Aug 10, 2026 | [Verify](https://cert.efset.org/Fj5Ahr) | Private |
+| Duolingo English Test (125, CEFR B2) | Duolingo | Aug 10, 2026 | Not published (report holds a photo and date of birth) | Private |
 | REST API (Intermediate) | HackerRank | Dec 7, 2026 | [Verify](https://www.hackerrank.com/certificates/3d53ee0041dd) | Private |
 | SQL (Basic) | HackerRank | Dec 9, 2026 | [Verify](https://www.hackerrank.com/certificates/fd42fbe736e7) | [Notes](https://github.com/DanielGodriNeto/HackerRank-SQL-Basic) |
 | Introduction to Playwright | Test Automation University | Dec 11, 2026 | [Proof](certificates/tau/introduction-to-playwright/certificate.png) | Private |
