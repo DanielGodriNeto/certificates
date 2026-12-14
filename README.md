@@ -47,7 +47,7 @@ Click a badge to open its official verification page, or the certificate file wh
 | Duolingo English Test (125, CEFR B2) | Duolingo | Aug 10, 2026 | Not published (report holds a photo and date of birth) | Private |
 | REST API (Intermediate) | HackerRank | Dec 7, 2026 | [Verify](https://www.hackerrank.com/certificates/3d53ee0041dd) | Private |
 | SQL (Basic) | HackerRank | Dec 9, 2026 | [Verify](https://www.hackerrank.com/certificates/fd42fbe736e7) | [Notes](https://github.com/DanielGodriNeto/HackerRank-SQL-Basic) |
-| Introduction to Playwright | Test Automation University | Dec 11, 2026 | [Proof](certificates/tau/introduction-to-playwright/certificate.png) | Private |
+| Introduction to Playwright | Test Automation University | Dec 11, 2026 | [Proof](certificates/tau/introduction-to-playwright/certificate.png) | [Notes](https://github.com/DanielGodriNeto/TAU-Introduction-to-Playwright) |
 | Advanced Playwright | Test Automation University | Dec 10, 2026 | [Proof](certificates/tau/advanced-playwright/certificate.png) | Private |
 | Algorithmic Reasoning: Jokenpo project, 1st place | PUC-PR | Apr 23, 2026 | [Proof](certificates/puc-pr/jokenpo-1st-place/certificate.pdf) | [Project repo](https://github.com/DanielGodriNeto/PjBL-RA1-Jokenpo) |
 | Algorithmic Reasoning: Batalha Naval project, 2nd place | PUC-PR | Jun 11, 2026 | [Proof](certificates/puc-pr/batalha-naval-2nd-place/certificate.pdf) | Private |
