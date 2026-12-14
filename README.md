@@ -25,3 +25,32 @@ Click a badge to open its official verification page, or the certificate file wh
 <a href="certificates/puc-pr/jokenpo-1st-place/certificate.pdf"><img src="certificates/puc-pr/jokenpo-1st-place/badge.png" width="110" alt="Algorithmic Reasoning: Jokenpo project, 1st place"></a>
 <a href="certificates/puc-pr/batalha-naval-2nd-place/certificate.pdf"><img src="certificates/puc-pr/batalha-naval-2nd-place/badge.png" width="110" alt="Algorithmic Reasoning: Batalha Naval project, 2nd place"></a>
 </p>
+
+## Catalog
+
+| Certificate | Issuer | Date | Verify | Notes |
+|---|---|---|---|---|
+| AWS Cloud Practitioner Essentials | AWS Training & Certification | Dec 7, 2026 | [Proof](certificates/aws/cloud-practitioner-essentials/certificate.pdf) | [Notes](https://github.com/DanielGodriNeto/AWS-Cloud-Practitioner-Essentials) |
+| AI Fluency: Framework and Foundations | Anthropic (Claude Academy) | Dec 8, 2026 | [Verify](https://academy.claude.com/verify/797c190354d46b497912b2461029f67a) | [Notes](https://github.com/DanielGodriNeto/AI-Fluency-Framework-Foundations) |
+| Generative AI Fundamentals | Databricks Academy | Dec 10, 2026 | [Verify](https://credentials.databricks.com/d4adbb5c-42c1-496a-992a-0aa36e491db3) | Private |
+| Google AI Professional Certificate | Google (Coursera) | Jul 12, 2026 | [Verify](https://coursera.org/verify/professional-cert/0OJAM6LTNZGI) | Private |
+| AI Fundamentals | Google (Coursera) | Jul 10, 2026 | [Verify](https://coursera.org/verify/XSKQQZLAN3RQ) | Private |
+| AI for Brainstorming and Planning | Google (Coursera) | Jul 10, 2026 | [Verify](https://coursera.org/verify/QB5WY0CC2SL3) | Private |
+| AI for Research and Insights | Google (Coursera) | Jul 10, 2026 | [Verify](https://coursera.org/verify/CB79L5SZEKGL) | Private |
+| AI for Writing and Communicating | Google (Coursera) | Jul 10, 2026 | [Verify](https://coursera.org/verify/0K0NVT72293C) | Private |
+| AI for Content Creation | Google (Coursera) | Jul 11, 2026 | [Verify](https://coursera.org/verify/0H431NOK9TI0) | Private |
+| AI for Data Analysis | Google (Coursera) | Jul 11, 2026 | [Verify](https://coursera.org/verify/IFI1MFAO13YM) | Private |
+| AI for App Building | Google (Coursera) | Jul 12, 2026 | [Verify](https://coursera.org/verify/31YKY3VYDG0O) | Private |
+| Foundations of Cybersecurity | Google (Coursera) | Jul 29, 2026 | [Verify](https://coursera.org/verify/CIV6AUM7RHKF) | Private |
+| REST API (Intermediate) | HackerRank | Dec 7, 2026 | [Verify](https://www.hackerrank.com/certificates/3d53ee0041dd) | Private |
+| SQL (Basic) | HackerRank | Dec 9, 2026 | [Verify](https://www.hackerrank.com/certificates/fd42fbe736e7) | [Notes](https://github.com/DanielGodriNeto/HackerRank-SQL-Basic) |
+| Introduction to Playwright | Test Automation University | Dec 11, 2026 | [Proof](certificates/tau/introduction-to-playwright/certificate.png) | Private |
+| Advanced Playwright | Test Automation University | Dec 10, 2026 | [Proof](certificates/tau/advanced-playwright/certificate.png) | Private |
+| Algorithmic Reasoning: Jokenpo project, 1st place | PUC-PR | Apr 23, 2026 | [Proof](certificates/puc-pr/jokenpo-1st-place/certificate.pdf) | [Project repo](https://github.com/DanielGodriNeto/PjBL-RA1-Jokenpo) |
+| Algorithmic Reasoning: Batalha Naval project, 2nd place | PUC-PR | Jun 11, 2026 | [Proof](certificates/puc-pr/batalha-naval-2nd-place/certificate.pdf) | Private |
+
+Proof files live in `certificates/<issuer>/<course>/`, next to the badge image (PNG and SVG when available). "Private" means the course notes are not published.
+
+## Badge generation
+
+The badges are generated with [badgify](https://github.com/DanielGodriNeto/badgify), a Claude Code skill that turns a certificate into a consistent badge image.
